@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hi, I'm Ankesh Kumar 👋
 
-<!--
-**Ankesh2005-rgb/Ankesh2005-rgb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Student  
+💻 MERN Stack Developer  
 
-Here are some ideas to get you started:
+### Skills
+- HTML
+- CSS
+- JavaScript
+- React
+- Node.js
+- Express.js
+- MongoDB
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Goal
+- Open Source Contributor
+- GSoC 2026 Aspirant
